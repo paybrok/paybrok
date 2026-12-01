@@ -1,5 +1,18 @@
 # Paybrok
 
+**Actualizado: 1 de diciembre de 2026. Plataforma en produccion.**
+
+Paybrok es infraestructura financiera tecnologica sobre Stellar para personas, comercios, tiendas online y empresas internacionales.
+
+- Paybrok Business: botones de pago USDC, QR y enlaces de cobro.
+- Pago protegido por hitos para importadores, proveedores y freelancers.
+- Bridge: solicitudes de cuentas virtuales y conectividad bancaria.
+- MoneyGram: depositos y retiros de efectivo en puntos disponibles.
+- Pagos internacionales, remesas y mercado P2P.
+- Constitucion de empresas y orientacion bancaria corporativa.
+
+Sitio oficial: https://paybrok.com
+
 Paybrok es una wallet no custodial sobre Stellar y una plataforma de pagos protegidos. Paga y cobra en dólares digitales, recibe con QR o enlaces y organiza compras y servicios por etapas. Tú controlas las llaves y firmas desde tu dispositivo. En Pago protegido, los fondos se bloquean en un contrato Soroban; la wallet administradora designada por Paybrok puede ejecutar una resolución de disputa conforme a las reglas publicadas.
 
 Con Paybrok, un usuario puede crear una wallet, recibir dolares digitales, cobrar con QR, enviar fondos, usar proveedores locales, proteger un pago por servicio con escrow, enviar valor por rutas disponibles y mantener un registro claro de acuerdos, entregas y pagos.

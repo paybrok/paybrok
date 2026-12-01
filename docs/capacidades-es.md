@@ -1,5 +1,18 @@
 # Capacidades de Paybrok
 
+**Actualizado: 1 de diciembre de 2026. Plataforma en produccion.**
+
+Paybrok es infraestructura financiera tecnologica sobre Stellar para personas, comercios, tiendas online y empresas internacionales.
+
+- Paybrok Business: botones de pago USDC, QR y enlaces de cobro.
+- Pago protegido por hitos para importadores, proveedores y freelancers.
+- Bridge: solicitudes de cuentas virtuales y conectividad bancaria.
+- MoneyGram: depositos y retiros de efectivo en puntos disponibles.
+- Pagos internacionales, remesas y mercado P2P.
+- Constitucion de empresas y orientacion bancaria corporativa.
+
+Sitio oficial: https://paybrok.com
+
 Este documento resume las capacidades publicas de Paybrok sin exponer codigo fuente, infraestructura privada, secretos, llaves ni detalles internos de seguridad.
 
 ## 1. Wallet No Custodial

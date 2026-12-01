@@ -1,5 +1,18 @@
 # Paybrok Features
 
+**Updated: December 1, 2026. Production platform.**
+
+Paybrok is financial payment infrastructure built on Stellar for individuals, merchants, online stores and international businesses.
+
+- Paybrok Business: USDC payment buttons, QR codes and payment links.
+- Protected milestone payments for importers, suppliers and freelancers.
+- Bridge: virtual account applications and banking connectivity on supported routes.
+- MoneyGram: cash deposits and withdrawals through available locations.
+- International payments, remittances and P2P exchange.
+- Business formation and corporate banking guidance.
+
+Official website: https://paybrok.com
+
 This page lists Paybrok's public product features in human terms.
 
 ## Wallet
