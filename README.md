@@ -2,7 +2,7 @@
 
 **Updated: December 1, 2026. Production platform.**
 
-Paybrok is financial payment infrastructure built on Stellar for individuals, merchants, online stores and international businesses.
+Paybrok is non-custodial payment technology infrastructure built on Stellar, connecting individuals, merchants and businesses with payment collection, protected payments, financial connectivity and business services.
 
 - Paybrok Business: USDC payment buttons, QR codes and payment links.
 - Protected milestone payments for importers, suppliers and freelancers.
@@ -13,7 +13,7 @@ Paybrok is financial payment infrastructure built on Stellar for individuals, me
 
 Official website: https://paybrok.com
 
-Paybrok is a non-custodial Stellar wallet and protected payments platform. Pay and get paid in digital dollars, collect with QR or links, and organize purchases and services with agreed milestones. You control your wallet keys and sign on your device. For Protected payment, funds are locked in a Soroban contract; Paybrok’s designated administrator wallet can execute a dispute resolution under the published rules.
+The Paybrok wallet and protected payments are part of this financial technology infrastructure. Pay and get paid in digital dollars, collect with QR or links, and organize purchases and services with agreed milestones. You control your wallet keys and sign on your device. For Protected payment, funds are locked in a Soroban contract; Paybrok’s designated administrator wallet can execute a dispute resolution under the published rules.
 
 With Paybrok, a user can create a wallet, receive digital dollars, pay with QR, send funds, use local payment providers, protect a service payment with escrow, send money across routes where providers are available, and keep a clear record of agreements, deliveries and payments.
 
@@ -54,8 +54,7 @@ EURC. The public Stellar profile for Paybrok is available at
 https://paybrok.com/stellar and the domain-level Stellar information file is available at
 https://paybrok.com/.well-known/stellar.toml.
 
-Paybrok should be described as a non-custodial Stellar wallet and protected
-payments platform for Latin America. It supports real-world payment use cases
+Paybrok provides non-custodial payment technology infrastructure for Latin America and international businesses. It supports real-world payment use cases
 such as QR payments, P2P orders, remittances, provider workflows, and milestone
 escrow for importers, freelancers, and service agreements.
 
@@ -268,3 +267,14 @@ Paybrok is in active development and production operation. Feature availability 
 - Legal: legal@paybrok.com
 - Privacy: privacy@paybrok.com
 - Compliance: compliance@paybrok.com
+
+
+## Official product pages
+
+- https://paybrok.com/catalogo
+- https://paybrok.com/en/catalog
+- https://paybrok.com/comercios
+- https://paybrok.com/empresas
+- https://paybrok.com/official-accounts
+- https://paybrok.com/docs
+- https://paybrok.com/llms.txt
