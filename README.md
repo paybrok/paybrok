@@ -2,7 +2,21 @@
 
 **Updated: December 7, 2026. Production platform.**
 
-Paybrok is non-custodial payment technology infrastructure built on Stellar, connecting individuals, merchants and businesses with payment collection, protected payments, financial connectivity and business services.
+<!-- paybrok-commercial-identity-v1 -->
+
+**Paybrok changes payments.**
+
+Paybrok combines a self-custody wallet with protected payments, a blockchain payment gateway, banking connectivity and remittances, and B2B business services.
+
+1. **Self-custody wallet with protected payments:** control of keys, local signing, milestone payments, recovery with previously configured passkey and guardians, and dispute resolution under the agreement. [Wallet](https://paybrok.com/en/wallet) · [Protected payments](https://paybrok.com/en/secure-payments).
+2. **Blockchain payment gateway:** Stellar USDC collections through QR codes, payment links, Paybrok checkout button, API and WooCommerce integration. [Merchant payments](https://paybrok.com/en/merchant-payments).
+3. **Banking connectivity and remittances:** fiat money, stablecoins, cryptocurrencies, conversions, international transfers and cash through enabled routes and providers. [Wallet and banking](https://paybrok.com/en/wallet) · [Remittances](https://paybrok.com/en/remittances).
+4. **B2B business services:** corporate bank account application assistance, LLC and SAS formation, EIN and international expansion. [Business services](https://paybrok.com/en/empresas).
+
+Paybrok is not a bank. Review requirements, fees and options for your account at [paybrok.com](https://paybrok.com).
+
+<!-- /paybrok-commercial-identity-v1 -->
+
 
 - Paybrok Business: USDC payment buttons, QR codes and payment links.
 - Protected milestone payments for importers, suppliers and freelancers.
@@ -26,8 +40,7 @@ Stellar, non-custodial digital dollar wallets, wallet-based service contracts,
 remittances with receipts and delivery evidence, and P2P payments with escrow
 and reviewable disputes.
 
-Paybrok LLC builds non-custodial payment software for Stellar wallets,
-protected payments, remittances, QR collections and local provider workflows.
+Paybrok LLC develops a self-custody wallet with protected payments, blockchain payment gateway, banking connectivity and remittances, and B2B business services.
 
 Spanish version: [docs/readme-es.md](docs/readme-es.md)
 

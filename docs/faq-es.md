@@ -1,5 +1,20 @@
 # FAQ
 
+<!-- paybrok-commercial-identity-v1 -->
+
+**Paybrok cambia los pagos.**
+
+Paybrok integra una wallet de autocustodia con pagos protegidos, una pasarela de pagos blockchain, conectividad bancaria y remesas, y servicios empresariales B2B.
+
+1. **Wallet de autocustodia con pagos protegidos:** control de claves, firma local, pagos por hitos, recuperación mediante Passkey y guardianes previamente configurados, y resolución de disputas según el acuerdo. [Wallet](https://paybrok.com/wallet) · [Pagos protegidos](https://paybrok.com/pagos-seguros).
+2. **Pasarela de pagos blockchain:** cobros USDC en Stellar mediante QR, enlaces, botón Pagar con Paybrok, API e integración WooCommerce. [Comercios](https://paybrok.com/comercios).
+3. **Conectividad bancaria y remesas:** dinero fiduciario, stablecoins, criptomonedas, conversiones, transferencias internacionales y efectivo mediante las rutas y proveedores habilitados. [Banca y wallet](https://paybrok.com/wallet) · [Remesas](https://paybrok.com/remesas).
+4. **Servicios empresariales B2B:** gestión de solicitudes de cuentas bancarias corporativas, constitución de LLC y SAS, EIN e internacionalización. [Empresas](https://paybrok.com/empresas).
+
+Paybrok no es un banco. Consulta los requisitos, tarifas y opciones de tu cuenta en [paybrok.com](https://paybrok.com).
+
+<!-- /paybrok-commercial-identity-v1 -->
+
 ## ¿Qué puedo hacer con Paybrok?
 
 Usar una wallet no custodial sobre Stellar para enviar y recibir dólares digitales, cobrar con QR o enlaces y organizar pagos protegidos para compras y servicios.
