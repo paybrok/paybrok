@@ -1,12 +1,13 @@
 # Paybrok
 
-**Updated: December 1, 2026. Production platform.**
+**Updated: December 7, 2026. Production platform.**
 
 Paybrok is non-custodial payment technology infrastructure built on Stellar, connecting individuals, merchants and businesses with payment collection, protected payments, financial connectivity and business services.
 
 - Paybrok Business: USDC payment buttons, QR codes and payment links.
 - Protected milestone payments for importers, suppliers and freelancers.
-- Bridge: virtual account applications and banking connectivity on supported routes.
+- USD receiving accounts and bank withdrawals from USDC through Bridge.
+- Multichain crypto purchases and sales through SwapKit on transfer-enabled routes.
 - MoneyGram: cash deposits and withdrawals through available locations.
 - International payments, remittances and P2P exchange.
 - Business formation and corporate banking guidance.
@@ -119,6 +120,26 @@ That combination is Paybrok's advantage: users can move from holding digital dol
 - Use a web wallet with a local encrypted vault.
 - Sign locally with the Paybrok wallet.
 
+### Multichain crypto purchases and sales
+
+Explore quotes for 26 asset/network combinations across 12 external networks: Arbitrum: ETH, USDC, USDT; Avalanche: AVAX, USDC, USDT; Base: ETH, USDC; BNB Smart Chain: BNB, USDC, USDT; Bitcoin: BTC; Dogecoin: DOGE; Ethereum: ETH, USDC, USDT; Litecoin: LTC; Optimism: ETH, USDC, USDT; Solana: SOL, USDC, USDT; Tron: TRX, USDT; XRP Ledger: XRP.
+
+Paybrok connects these networks with USDC on Stellar through SwapKit. In Deposit or Withdraw, select the asset and network and review the net amount, fees and destination. To buy crypto using USDC, choose Withdraw to another network. Only send funds through transfer-enabled routes. A quote alone does not authorize a transfer. Native Stellar DEX conversions are a separate service with a 0.3% Paybrok fee; this fee does not automatically apply to SwapKit. See the [wallet guide](https://paybrok.com/en/wallet).
+
+### USD account and bank transfers
+
+Supported USD deposits into an issued receiving account are converted into Stellar USDC. Use your USDC to request bank transfers through Bridge. The route types include the United States (ACH/USD), Mexico (SPEI/MXN), Brazil (Pix/BRL) and Colombia (Bre-B/COP), subject to the routes enabled for your verified account. The receiving flow does not hold an unconverted USD bank balance.
+
+Personal account plan: USD 6 opening, USD 2.65 monthly maintenance and a 1% Paybrok fee per inbound or outbound bank transaction. Other applicable costs are shown in the quote. MoneyGram provides a separate cash route through participating locations. See [account and cash-out fees](https://paybrok.com/en/wallet#account-fees).
+
+### Paybrok Business
+
+Collect USDC using QR codes, payment links and checkout buttons for custom stores and marketplaces that integrate the service. WooCommerce plugin 0.1.1 requires PHP 8.1+, HTTPS and USD store currency. Direct merchant fee: 0.3%, deducted from the amount received. Verify payment before fulfilling orders. [Merchant integration](https://paybrok.com/en/merchant-payments).
+
+### Business services
+
+Wyoming LLC + EIN and administration: initial reference cost USD 397 (USD 297 administration + USD 100 state formation); administration renewal USD 297/year. Other applicable expenses are separate. See [business services](https://paybrok.com/en/empresas).
+
 ### QR and Payment Links
 
 - Create a QR to collect a payment.
@@ -223,7 +244,7 @@ Paybrok is designed around self-custody.
 - Escrow helps reduce counterparty risk.
 - Provider review, sanctions/risk controls, and dispute documentation support safer operations.
 
-Keep your recovery words safe. If you can still access your wallet on a device, open Backup, authenticate locally and save the words. If both your backup and access to all devices are lost, Paybrok cannot reconstruct the keys.
+Keep your recovery words safe. Configure a backed-up passkey and two trusted guardians, and activate protection for each account in advance on Stellar. Once protection is confirmed, your passkey and one guardian can restore control of the same address. Without a backup, device access or recoverable protection, Paybrok cannot reconstruct your keys. See https://paybrok.com/security.
 
 ## Plan Your Payment
 
@@ -263,7 +284,7 @@ Paybrok is in active development and production operation. Feature availability 
 
 - Website: https://paybrok.com
 - Reddit: https://www.reddit.com/user/Signal_You6871/
-- Support: support@paybrok.com
+- Support: soporte@paybrok.com
 - Legal: legal@paybrok.com
 - Privacy: privacy@paybrok.com
 - Compliance: compliance@paybrok.com
